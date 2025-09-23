@@ -17,7 +17,7 @@ This repository contains examples of projects and I previously worked on. Feel f
 
 - **Python** Singapore tourism project: Segmenting Singapore tourist using **K-means and K-prototype** - [Click Here](https://github.com/alvinhh01/SingaporeTourismProject)
   
-- **Python** Analysing HDB datasets [Click Here](https://github.com/alvinhh01/HDB_three_four_room_analysis)
+- **Python** Analysing HDB datasets - 3/4 room bedrooms categorised based on areas, Pearson Correlation [Click Here](https://github.com/alvinhh01/HDB_three_four_room_analysis)
 
 - **Python** Keras - Fashion MNIST - Convolutional Neural Networks (CNNs) for image classification using Keras - [Click Here](https://github.com/alvinhh01/CNNclassificationFashion/blob/main/CA1_Fashion.ipynb)
 
