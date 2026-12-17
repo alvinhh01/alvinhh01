@@ -27,6 +27,7 @@ This repository contains examples of projects and I previously worked on. Feel f
   
 ## Personal Projects
 
+-	Automated Telegram Bot - Deployed as a persistent cloud worker on Railway monitors a Telegram channel in real time regex-based NLP filtering - [Click Here](https://github.com/alvinhh01/researchparse)
 
 - **SQL** - analysing datasets from the book - SQL QuickStart Guide, Walter Shields [Click Here](https://github.com/alvinhh01/SQL)
   
