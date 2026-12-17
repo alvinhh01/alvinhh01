@@ -7,7 +7,7 @@ This repository contains examples of projects and I previously worked on. Feel f
 
 ## Highlighted Projects
 
-- **Python, Regex, Arena Simulation** Python | Arena Simulation | Monte Carlo Simulation | Statistical Modelling | Newsvendor Problem (Inventory Optimisation) - https://github.com/alvinhh01/lemonadestandproject
+- **Python, Regex, Arena Simulation** Python | Arena Simulation | Monte Carlo Simulation | Statistical Modelling | Newsvendor Problem (Inventory Optimisation) - https://alvinhh01.github.io/lemonadesimulationproject/
   
 - **Python** Analysing HDB datasets - linear regression [Click Here](https://github.com/alvinhh01/HDBanalysisCA1)
 
